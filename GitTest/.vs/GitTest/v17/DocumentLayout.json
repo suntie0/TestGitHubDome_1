@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Git\\WorkSpace\\GitHubTest\\TestGitHubDome_1\\GitTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22CD292A-3B49-44E6-B478-4F29FC304359}|GitTest\\GitTest.csproj|d:\\git\\workspace\\githubtest\\testgithubdome_1\\gittest\\gittest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22CD292A-3B49-44E6-B478-4F29FC304359}|GitTest\\GitTest.csproj|solutionrelative:gittest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 4,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Git\\WorkSpace\\GitHubTest\\TestGitHubDome_1\\GitTest\\GitTest\\Program.cs",
+              "RelativeDocumentMoniker": "GitTest\\Program.cs",
+              "ToolTip": "D:\\Git\\WorkSpace\\GitHubTest\\TestGitHubDome_1\\GitTest\\GitTest\\Program.cs",
+              "RelativeToolTip": "GitTest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:50:42.324Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
